@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://aktautouta.github.io/.github/create-booklet">  
+<a href="https://salidorandee.github.io/.github/create-booklet-design">  
 <img src="https://img.shields.io/badge/Download_Create_Booklet_for_Mac-darkblue?style=for-the-badge&logo=apple" alt="Download Create Booklet for Mac">  
 </a>  
 </div>  
